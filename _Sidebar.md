@@ -1,4 +1,5 @@
 - [Home](Home)
 - [Requisitos e Regras](Requisitos-e-Regras)
+- [Requisitos Não Funcionais de Performance] (Requisitos-Não-Funcionais-de-Performance)
 - [Plano de Testes](Plano-de-Testes)
 - [Casos de Teste](Casos-de-Teste)
