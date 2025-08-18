@@ -9,6 +9,6 @@
 ---
 
 ✍️ Criado por [Ludmila Ávila](https://github.com/ludmilavila)  
-🌸 Projeto de portfólio desenvolvido durante a mentoria de [Júlio de Lima](https://www.linkedin.com/in/juliodelimas/).
+🌸 Projeto de portfólio desenvolvido durante a mentoria 2.0 de [Júlio de Lima](https://www.linkedin.com/in/juliodelimas/).
 
 </div>
