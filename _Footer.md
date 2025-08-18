@@ -2,6 +2,8 @@
 
 <div align="center">
 
+<img src="C:\Users\ludmi\Downloads\logo-api.png" alt="Logo Book Swap" width="120"/>
+
 📚 **Book Swap API** – API para troca e doação de livros  
 
 🔗 [Voltar para Home](./Home) | [Requisitos e Regras](Requisitos-e-Regras) | [Fluxo Básico](./Fluxo) | [Plano de Testes](./Plano-de-Testes)  
