@@ -1,4 +1,4 @@
-# 📋 Requisitos e Regras de Negócio — Book Swap API
+# 📋 Requisitos e Regras de Negócio - Book Swap API
 
 Este documento descreve os **requisitos funcionais** e as **regras de negócio** da **Book Swap API**.
 
