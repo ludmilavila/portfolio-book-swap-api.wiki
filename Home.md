@@ -3,6 +3,6 @@
 Bem-vindo! Aqui você encontra a documentação de **Requisitos** e, em breve, o **Plano de Testes** e os **Casos de Teste**.
 
 - [Requisitos Funcionais e Regras](Requisitos-e-Regras)
-- [Requisitos Não Funcionais de Performance](Requisitos-Nao-Funcionais-de-Performance)
+- [Requisitos Não Funcionais de Performance](Requisitos-Não-Funcionais-de-Performance)
 - [Plano de Testes](Plano-de-Testes)
 - [Casos de Teste](Casos-de-Teste)
