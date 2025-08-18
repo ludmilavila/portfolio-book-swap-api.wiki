@@ -1,4 +1,4 @@
-# Requisitos Não Funcionais de Performance – Book Swap API
+# Requisitos Não Funcionais de Performance - Book Swap API
 
 Este documento descreve os **requisitos não funcionais de performance** da **Book Swap API**, definindo critérios mínimos de desempenho que a API deve atender sob condições de carga simulada. Os testes devem ser realizados utilizando a ferramenta **K6**, permitindo monitoramento de métricas de tempo de resposta, taxa de falha, throughput e uso de usuários virtuais.
 
