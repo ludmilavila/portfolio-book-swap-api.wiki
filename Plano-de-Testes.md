@@ -25,7 +25,7 @@ Baseado na ISO-29119-3.
 
 ## 3. Condições de Teste e Camadas  
 
-### US01 – Autenticação (`/auth`)  
+### US01 – Autenticação (`/auth/login`)  
 | ID | Condição | Resultado Esperado | Camada |
 |----|----------|--------------------|--------|
 | 1 | Login com credenciais válidas | Token JWT retornado | API |
