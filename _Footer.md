@@ -4,7 +4,7 @@
 
 📚 **Book Swap API** – API para troca e doação de livros  
 
-🔗 [Voltar para Home](./Home) | [Requisitos Funcionais e Regras](Requisitos-e-Regras) | [Requisitos Não Funcionais de Performance](Requisitos%20Não%20Funcionais%20de%20Performance) | [Plano de Testes](./Plano-de-Testes)  
+🔗 [Voltar para Home](./Home) | [Requisitos Funcionais e Regras](Requisitos-e-Regras) | [Requisitos Não Funcionais de Performance](Requisitos%20Não%20Funcionais%20de%20Performance) | [Plano de Testes](./Plano-de-Testes) | [Casos de Teste](Casos-de-Teste)
 
 ---
 
