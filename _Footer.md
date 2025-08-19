@@ -2,7 +2,7 @@
 
 <div align="center">
 
-📚 **Book Swap API** – API para troca e doação de livros  
+📚 **Book Swap API** - API para troca e doação de livros  
 
 🔗 [Voltar para Home](./Home) | [Requisitos](Requisitos) | [Plano de Testes](./Plano-de-Testes) | [Casos de Teste](Casos-de-Teste)
 
