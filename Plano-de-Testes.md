@@ -121,4 +121,4 @@ Portanto:
 
 | ID | Defeito | Camada |
 |----|---------|--------|
-| BUG-001 | Endpoint /livros retorna 500 em vez de 405 para métodos não permitidos | API |
+| BUG-002 | API está permitindo cadastrar usuário com e-mail já cadastrado anteriormente | API |
