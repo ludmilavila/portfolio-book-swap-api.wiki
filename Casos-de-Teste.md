@@ -69,7 +69,7 @@ E o corpo da resposta deve conter uma mensagem de erro informando que a autentic
 - **Pré-condições:**  
   - Usuário não deve estar cadastrado.
 - **Requisição:** 
-  - `POST /usuarios` com nome, e-mail e senha válidos.  
+  - `POST /usuarios` com `{ nome, e-mail e senha }` válidos.  
 - **Resultado Esperado:** 
   - Retornar Status `201 Created` com mensagem de sucesso.  
 
@@ -95,13 +95,13 @@ E o corpo da resposta deve conter uma mensagem de sucesso
 ```gherkin
 Dado que o usuário está cadastrado com e-mail e senha válidos
 Quando envio a requisição POST /usuarios com o mesmo e-mail
-Então a resposta deve retornar o status 400
+Então a resposta deve retornar status 400
 E o corpo da resposta deve conter uma mensagem informando que o e-mail já está cadastrado
 ```
 
 ---
 
-### CT06 – Cadastrar usuário sem campos obrigatórios  
+### CT06 – Cadastrar usuário sem informar campos obrigatórios  
 - **Prioridade:** Média
 - **Rastreabilidade:** US02
 - **Pré-condições:**  
@@ -139,7 +139,7 @@ E o corpo da resposta deve conter uma mensagem de sucesso
 
 ---
 
-### CT08 – Cadastrar livro sem campo obrigatório  
+### CT08 – Cadastrar livro sem informar campo obrigatório  
 - **Prioridade:** Média
 - **Rastreabilidade:** US03
 - **Pré-condições:**  
