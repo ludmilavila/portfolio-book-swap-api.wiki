@@ -121,4 +121,4 @@ Portanto:
 
 | ID | Defeito | Camada |
 |----|---------|--------|
-| BUG-002 | API está permitindo cadastrar usuário com e-mail já cadastrado anteriormente | API |
+| -- | -- | -- |
