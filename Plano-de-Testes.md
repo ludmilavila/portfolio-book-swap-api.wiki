@@ -39,7 +39,7 @@ Baseado na ISO-29119-3.
 |----|----------|--------------------|--------|
 | 1 | Cadastrar usuário com dados válidos | Usuário cadastrado com sucesso | API |
 | 2 | Cadastrar usuário com e-mail já existente | Erro informando que e-mail já está cadastrado. | API |
-| 3 | Cadastrar usuário sem campos obrigatórios | Erro de validação | API |
+| 3 | Cadastrar usuário sem informar campos obrigatórios | Erro de validação | API |
 
 ---
 
@@ -47,7 +47,7 @@ Baseado na ISO-29119-3.
 | ID | Condição | Resultado Esperado | Camada |
 |----|----------|--------------------|--------|
 | 1 | Cadastrar livro com título, autor e descrição | Livro cadastrado com sucesso | API |
-| 2 | Cadastrar livro sem campo obrigatório | Erro de validação | API |
+| 2 | Cadastrar livro sem informar campo obrigatório | Erro de validação | API |
 | 3 | Listar livros do usuário logado | Retornar lista de livros cadastrados | API |
 
 ---
@@ -94,7 +94,7 @@ Baseado na ISO-29119-3.
 | 2 | Login válido | Token retornado | API |
 | 3 | Cadastro de livro | Livro cadastrado com sucesso | API |
 | 4 | Cadastro de interesse em livro | Interesse cadastrado com sucesso | API |
-| 5 | Criação de match | Match pendente criado com sucesso | API |
+| 5 | Criação de match | Match com status pendente criado com sucesso | API |
 | 6 | Resposta ao match | Status atualizado com sucesso | API |
 
 **Ferramentas:** Mocha, Chai, Supertest 
