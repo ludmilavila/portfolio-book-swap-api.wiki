@@ -43,7 +43,7 @@ Este documento descreve os **requisitos funcionais** e as **regras de negócio**
 
 ### 7. Autenticação
 - Campos obrigatórios: email e senha.
-- Deve ser exigida para: cadastro de livros, cadastro de interesses, criação de match e resposta a match.  
+- Deve ser exigida para: cadastro de livros, busca de livros, cadastro de interesses, busca de interesses, criação de match e resposta a match.  
 - O token JWT retornado no login deve ser enviado no header Authorization: Bearer <token> em todas as operações autenticadas.
 - Usuário não cadastrado não deve conseguir realizar login.
 - **Cadastro de usuário** e **login** não precisam de autenticação.
