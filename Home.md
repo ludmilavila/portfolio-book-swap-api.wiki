@@ -9,3 +9,6 @@ Bem-vindo! Aqui você encontra a documentação de **Requisitos**, o **Plano de 
 - [Plano de Testes](Plano-de-Testes)
 - [Casos de Teste](Casos-de-Teste)
 
+
+🌸 Projeto de portfólio desenvolvido durante a mentoria 2.0 de [Júlio de Lima](https://www.linkedin.com/in/juliodelimas/).
+
