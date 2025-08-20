@@ -1,4 +1,4 @@
-# 📑 Casos de Teste - API Book Swap
+# 📑 Casos de Teste - Book Swap API
 
 Baseado na ISO-29119-3 e adaptado para testes de API.  
 
