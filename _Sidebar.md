@@ -4,3 +4,4 @@
   - [Requisitos Não Funcionais](Requisitos%20Não%20Funcionais%20de%20Performance)
 - [Plano de Testes](Plano-de-Testes)
 - [Casos de Teste](Casos-de-Teste)
+- [Histórico de Defeitos](https://github.com/ludmilavila/portfolio-book-swap-api/issues?q=is%3Aissue+label%3Abug+is%3Aclosed)
