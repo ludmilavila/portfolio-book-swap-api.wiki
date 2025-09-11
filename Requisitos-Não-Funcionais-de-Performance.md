@@ -28,7 +28,3 @@ Este documento descreve os **requisitos não funcionais de performance** da **Bo
 | `http_req_duration p(90)` | < 3s |
 | `http_req_duration max` | < 5s |
 | `http_req_failed rate` | < 1% |
-
-## Observação
-Atualmente, os testes de performance foram realizados apenas no endpoint **POST /usuarios**.  
-Os requisitos listados são aplicáveis a todos os endpoints da API, mas os resultados ainda precisam ser validados para os demais.
